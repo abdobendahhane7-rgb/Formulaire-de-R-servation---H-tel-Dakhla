@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire de Réservation - Hôtel Dakhla</title>
+</head>
+<body style="background-color:#f2f8ff; font-family:Arial, sans-serif;">
+        <center><h1 style="color:#001f66;">Formulaire de Réservation - Hôtel Dakhla</h1></center>
+        <hr>
+        <form>
+            <fieldset style="width:80%; border:2px solid #7da0d4; background-color:#f2f8ff;">
+                <legend style="font-weight:bold; color:#001f66;">Informations du client</legend>
+
+                <label><font color="darkblue">Nom complet :</font></label>
+                <input type="text" name="nom" size="30"><br><br>
+
+                <label><font color="darkblue">Adresse e-mail :</font></label>
+                <input type="email" name="email" size="30"><br><br>
+
+                <label><font color="darkblue">Type de chambre :</font></label>
+                <select name="chambre">
+                    <option>Simple</option>
+                    <option>Double</option>
+                    <option>Suite Deluxe</option>
+                </select><br><br>
+
+                <label><font color="darkblue">Date d'arrivée :</font></label>
+                <input type="date" name="arrivee"><br><br>
+
+                <label><font color="darkblue">Date de départ :</font></label>
+                <input type="date" name="depart"><br><br>
+
+                <label><font color="darkblue">Commentaires :</font></label><br>
+                <textarea name="commentaires" rows="4" cols="60"></textarea><br><br>
+
+                <input type="submit" value="Envoyer">
+                <input type="reset" value="Annuler">
+            </fieldset>
+        </form>
+        <br>
+        <hr>
+        <center>
+        <h2><font color="darkblue">Tarifs et Disponibilités des Chambres</font></h2>
+            <table border="1" cellspacing="0" cellpadding="8" align="center" style="border-collapse: collapse; width: 60%;"; border-color:#7da0d4;">
+                <tr bgcolor="#cfe2f3" align="center">
+                    <th><font color="#001f66">Type</font></th>
+                    <th><font color="#001f66">Prix/Nuit</font></th>
+                    <th><font color="#001f66">Capacité</font></th>
+                    <th><font color="#001f66">Disponibilité</font></th>
+                </tr>
+                <tr align="center">
+                    <td bgcolor="#fff4e1"><font color="darkblue">Simple</font></td>
+                    <td><font color="darkblue">400 MAD</font></td>
+                    <td><font color="darkblue">1 personne</font></td>
+                    <td bgcolor="lightgreen" rowspan="2"><font color="darkblue">Disponible</font></td>
+                </tr>
+                <tr align="center">
+                    <td bgcolor="#fff4e1"><font color="darkblue">Double</font></td>
+                    <td><font color="darkblue">650 MAD</font></td>
+                    <td><font color="darkblue">2 personnes</font></td>
+                </tr>
+                <tr align="center">
+                    <td colspan="2"  bgcolor="#ffe5e5"><font color="darkblue">Suite Deluxe</font></td>
+                    <td><font color="darkblue">4 personnes</font></td>
+                    <td bgcolor="#f5a6a6"><font color="darkblue">Complet</font></td>
+                </tr>
+            </table>
+        </center>
+</body>
+</html>
